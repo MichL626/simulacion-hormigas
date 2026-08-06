@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Simulación de Colonia de Hormigas</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- Encabezado principal de la aplicación -->
+    <header>
+
+        <h1>🐜 Simulación de Colonia de Hormigas 🐜 🐜 🐜</h1>
+
+        <p>
+            Grupo D | Matemática Discreta 2
+        </p>
+
+    </header>
+
+    <!-- Contenedor principal -->
+    <main class="contenedor">
+
+        <!-- Área donde se representa el grafo -->
+        <section class="panel mapa">
+
+            <h2>Mapa de la colonia</h2>
+        
+            <svg id="grafo" viewBox="0 0 1000 850">
+        
+                <g id="lineas"></g>
+        
+                <g id="nodos"></g>
+        
+                <g id="comidas"></g>
+        
+                <g id="hormigas"></g>
+        
+            </svg>
+        
+        </section>
+
+        <!-- Panel con la información de la simulación -->
+        <aside class="panel lateral">
+
+            <h2>Información</h2>
+
+            <!-- Tiempo transcurrido -->
+            <div class="tarjeta">
+
+                <strong>Tiempo</strong>
+
+                <span id="tiempo">0</span>
+
+            </div>
+
+            <!-- Cantidad de hormigas disponibles -->
+            <div class="tarjeta">
+
+                <strong>Hormigas libres</strong>
+
+                <span id="libres">0</span>
+
+            </div>
+
+            <!-- Cantidad de hormigas realizando una tarea -->
+            <div class="tarjeta">
+
+                <strong>Hormigas ocupadas</strong>
+
+                <span id="ocupadas">0</span>
+
+            </div>
+
+            <!-- Alimentos pendientes de recolección -->
+            <div class="tarjeta">
+
+                <strong>Comidas pendientes</strong>
+
+                <span id="pendientes">0</span>
+
+            </div>
+
+            <!-- Total de alimentos recolectados -->
+            <div class="tarjeta">
+
+                <strong>Recolectadas</strong>
+
+                <span id="recolectadas">0</span>
+
+            </div>
+
+            <!-- Energía promedio de la colonia -->
+            <div class="tarjeta">
+
+                <strong>Energía promedio</strong>
+
+                <span id="energia">100%</span>
+
+            </div>
+
+            <!-- Controles de la simulación -->
+            <div class="botones">
+
+                <button id="btnIniciar">
+                    ▶ Iniciar
+                </button>
+
+                <button id="btnPausar">
+                    ⏸ Pausar
+                </button>
+
+                <button id="btnPaso">
+                    ⏭ Paso
+                </button>
+
+                <button id="btnReiniciar">
+                    🔄 Reiniciar
+                </button>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <!-- Registro de eventos generados durante la simulación -->
+    <section class="panel registro">
+
+        <h2>Registro de eventos</h2>
+
+        <div id="log"></div>
+
+    </section>
+
+    <!-- Archivos JavaScript -->
+    <script src="js/datos.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

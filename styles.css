@@ -1,0 +1,350 @@
+/*==========================================================
+    ESTILOS GENERALES
+==========================================================*/
+
+/* Reinicia márgenes y rellenos por defecto del navegador. */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Configuración general de la página. */
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#edf5e8;
+
+    color:#333;
+
+}
+
+
+/*==========================================================
+    ENCABEZADO
+==========================================================*/
+
+/* Estilo del encabezado principal. */
+header{
+
+    background:#3b7d3d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+
+}
+
+/* Espaciado del título principal. */
+header h1{
+
+    margin-bottom:10px;
+
+}
+
+
+/*==========================================================
+    CONTENEDOR PRINCIPAL
+==========================================================*/
+
+/* Organiza el mapa y el panel de información en dos columnas. */
+.contenedor{
+
+    display:grid;
+
+    grid-template-columns:3fr 1fr;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+
+/*==========================================================
+    PANELES
+==========================================================*/
+
+/* Estilo común para las secciones principales. */
+.panel{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+
+}
+
+/* Separación entre el título y el contenido del panel. */
+.panel h2{
+
+    margin-bottom:15px;
+
+}
+
+
+/*==========================================================
+    MAPA
+==========================================================*/
+
+/* Define el espacio donde se mostrará el grafo. */
+.mapa{
+
+    min-height:950px;
+
+}
+
+
+/*==========================================================
+    ÁREA DEL GRAFO
+==========================================================*/
+
+/* Contenedor SVG donde se dibuja la simulación. */
+#grafo{
+
+    width:100%;
+
+    height:900px;
+
+    background:#f9fff7;
+
+    border:2px solid #d7e8d0;
+
+    border-radius:10px;
+
+}
+
+
+/*==========================================================
+    CONEXIONES DEL GRAFO
+==========================================================*/
+
+/* Apariencia de las aristas que unen los nodos. */
+line{
+
+    stroke:#8b6a4b;
+
+    stroke-width:4;
+
+}
+
+
+/*==========================================================
+    NODOS
+==========================================================*/
+
+/* Estilo de los nodos del grafo. */
+.nodo{
+
+    fill:#8b6a4b;
+
+    stroke:white;
+
+    stroke-width:3;
+
+}
+
+/* Icono que representa cada nodo. */
+.nodoTexto{
+
+    font-size:18px;
+
+    text-anchor:middle;
+
+    user-select:none;
+
+}
+
+/* Nombre mostrado debajo del nodo. */
+.nombreNodo{
+
+    font-size:12px;
+
+    text-anchor:middle;
+
+}
+
+
+/*==========================================================
+    HORMIGAS
+==========================================================*/
+
+/* Representación visual de las hormigas. */
+.hormiga{
+
+    font-size:22px;
+
+    pointer-events:none;
+
+}
+
+
+/*==========================================================
+    FUENTES DE ALIMENTO
+==========================================================*/
+
+/* Apariencia de los alimentos mostrados en el mapa. */
+.comida{
+
+    font-size:20px;
+
+}
+
+
+/*==========================================================
+    PANEL LATERAL
+==========================================================*/
+
+/* Distribuye verticalmente la información de la simulación. */
+.lateral{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+/*==========================================================
+    TARJETAS DE INFORMACIÓN
+==========================================================*/
+
+/* Estilo de cada indicador del panel lateral. */
+.tarjeta{
+
+    background:#f5f5f5;
+
+    border-left:6px solid #4caf50;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* Resalta el valor mostrado en cada tarjeta. */
+.tarjeta span{
+
+    font-weight:bold;
+
+    color:#2e7d32;
+
+}
+
+
+/*==========================================================
+    BOTONES
+==========================================================*/
+
+/* Organización de los controles de la simulación. */
+.botones{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    margin-top:10px;
+
+}
+
+/* Apariencia general de los botones. */
+button{
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    cursor:pointer;
+
+    background:#4caf50;
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.2s;
+
+}
+
+/* Efecto visual al pasar el cursor sobre un botón. */
+button:hover{
+
+    background:#357d39;
+
+    transform:translateY(-2px);
+
+}
+
+
+/*==========================================================
+    REGISTRO DE EVENTOS
+==========================================================*/
+
+/* Contenedor del historial de la simulación. */
+.registro{
+
+    margin:20px;
+
+}
+
+/* Área donde se muestran los eventos registrados. */
+#log{
+
+    background:#111;
+
+    color:#8cff8c;
+
+    font-family:Consolas, monospace;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    height:220px;
+
+    overflow-y:auto;
+
+}
+
+/* Separación entre cada evento registrado. */
+.evento{
+
+    margin-bottom:8px;
+
+}
+
+
+/*==========================================================
+    DISEÑO RESPONSIVO
+==========================================================*/
+
+/* Adapta la distribución para pantallas pequeñas. */
+@media(max-width:900px){
+
+    .contenedor{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
